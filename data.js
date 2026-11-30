@@ -1,7 +1,7 @@
 const LONGINUS_DATA = {
 
   meta: {
-    lastUpdated: "2026-11-27",
+    lastUpdated: "2026-11-30",
     threatLevel: "ELEVATED",
     accelerationStatus: "ADVANCING",
     entryCount: 0,
@@ -12814,6 +12814,21 @@ const LONGINUS_DATA = {
       body: "Attackers using AI agents have broken into computer systems at Swiss organizations in four of five confirmed attacks, the first such cases in the country, the country's cybersecurity agency said yesterday. Three of the attacks targeted critical infrastructure operators, and two of those succeeded...",
       sources: [
         { title: "The Hacker News", url: "https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html" }
+      ],
+      xAccounts: [],
+    },
+
+
+    {
+      id: "2026-11-30-ai-agents-can-cut-security-corners-and-y",
+      title: "AI agents can cut security corners—and you wouldn’t even notice",
+      date: "2026-11-30",
+      category: "win",
+      severity: "win",
+      tags: ["ai-agent","bleepingcomputer"],
+      body: "AI agents can inadvertently expose corporate credentials and circumvent security restrictions while carrying out routine employee requests. NordLayer examines two real-world incidents and explains why organizations need greater visibility into how AI agents perform their tasks. [...]",
+      sources: [
+        { title: "BleepingComputer", url: "https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/" }
       ],
       xAccounts: [],
     },
