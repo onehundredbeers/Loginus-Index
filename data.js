@@ -1,7 +1,7 @@
 const LONGINUS_DATA = {
 
   meta: {
-    lastUpdated: "2026-11-30",
+    lastUpdated: "2026-12-01",
     threatLevel: "ELEVATED",
     accelerationStatus: "ADVANCING",
     entryCount: 0,
@@ -12829,6 +12829,35 @@ const LONGINUS_DATA = {
       body: "AI agents can inadvertently expose corporate credentials and circumvent security restrictions while carrying out routine employee requests. NordLayer examines two real-world incidents and explains why organizations need greater visibility into how AI agents perform their tasks. [...]",
       sources: [
         { title: "BleepingComputer", url: "https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/" }
+      ],
+      xAccounts: [],
+    },
+
+
+    {
+      id: "2026-11-30-amazon-takes-another-shot-at-productivit",
+      title: "Amazon takes another shot at productivity software, this time with AI agents",
+      date: "2026-11-30",
+      category: "win",
+      severity: "win",
+      tags: ["ai-agent","ars-technica"],
+      body: "AI agents can make edits, leave comments on documents, spreadsheets, presentations.",
+      sources: [
+        { title: "Ars Technica", url: "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/" }
+      ],
+      xAccounts: [],
+    },
+
+    {
+      id: "2026-11-30-navigating-eu-ai-act-requirements-for-ll",
+      title: "Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI",
+      date: "2026-11-30",
+      category: "hack",
+      severity: "moderate",
+      tags: ["ai-act","aws-ml"],
+      body: "In this post, we show you how to set up FLOPs tracking during LLM fine-tuning using the open source Fine-Tuning FLOPs Meter toolkit on Amazon SageMaker AI. You learn how to determine your compliance status with a single configuration flag and generate audit-ready documentation.",
+      sources: [
+        { title: "AWS ML", url: "https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai/" }
       ],
       xAccounts: [],
     },
