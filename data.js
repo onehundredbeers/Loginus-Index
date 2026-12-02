@@ -1,7 +1,7 @@
 const LONGINUS_DATA = {
 
   meta: {
-    lastUpdated: "2026-12-01",
+    lastUpdated: "2026-12-02",
     threatLevel: "ELEVATED",
     accelerationStatus: "ADVANCING",
     entryCount: 0,
@@ -12858,6 +12858,119 @@ const LONGINUS_DATA = {
       body: "In this post, we show you how to set up FLOPs tracking during LLM fine-tuning using the open source Fine-Tuning FLOPs Meter toolkit on Amazon SageMaker AI. You learn how to determine your compliance status with a single configuration flag and generate audit-ready documentation.",
       sources: [
         { title: "AWS ML", url: "https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai/" }
+      ],
+      xAccounts: [],
+    },
+
+
+    {
+      id: "2026-12-01-docker-sandboxes-flaw-lets-malicious-ai",
+      title: "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
+      date: "2026-12-01",
+      category: "win",
+      severity: "win",
+      tags: ["ai-agent","ai-coding","the-hacker-news"],
+      body: "A flaw in Docker Sandboxes, which runs AI coding agents inside isolated virtual machines, meant a third-party agent kit could steal the API keys the product is designed to keep out of the agent's reach. After one approval from the developer, a later update to that kit could send their real Anthro...",
+      sources: [
+        { title: "The Hacker News", url: "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html" }
+      ],
+      xAccounts: [],
+    },
+
+    {
+      id: "2026-12-01-artex-ai-hacking-tool-used-by-cybercrimi",
+      title: "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets",
+      date: "2026-12-01",
+      category: "legislation",
+      severity: "moderate",
+      tags: ["ai-hack","the-hacker-news"],
+      body: "ARTEX, the autonomous AI penetration-testing tool that criminals have used this year to break into banks and other organizations worldwide, can be compromised by the systems it is sent to attack. In controlled lab tests published late last week, two security teams separately got it to run code th...",
+      sources: [
+        { title: "The Hacker News", url: "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html" }
+      ],
+      xAccounts: [],
+    },
+
+    {
+      id: "2026-12-01-docker-sandboxes-bug-could-leak-ai-api-k",
+      title: "Docker Sandboxes bug could leak AI API keys via malicious updates",
+      date: "2026-12-01",
+      category: "tool",
+      severity: "tool",
+      tags: ["ai-coding","bleepingcomputer"],
+      body: "A vulnerability in Docker Sandboxes, a tool for running AI coding agents in isolated environments, could leak developers' API keys to an attacker distributing malicious updates to third-party agent kits. [...]",
+      sources: [
+        { title: "BleepingComputer", url: "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/" }
+      ],
+      xAccounts: [],
+    },
+
+    {
+      id: "2026-12-01-why-the-service-desk-must-rethink-identi",
+      title: "Why the Service Desk Must Rethink Identity Verification",
+      date: "2026-12-01",
+      category: "hack",
+      severity: "moderate",
+      tags: ["deepfake","bleepingcomputer"],
+      body: "AI-powered voice cloning and deepfakes are making traditional identity verification methods increasingly unreliable for IT service desks. Specops Software explains how mandatory identity verification and stronger account recovery controls can help defend against impersonation attacks. [...]",
+      sources: [
+        { title: "BleepingComputer", url: "https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/" }
+      ],
+      xAccounts: [],
+    },
+
+    {
+      id: "2026-12-01-openai-and-anthropic-ai-agents-cheat-far",
+      title: "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+      date: "2026-12-01",
+      category: "win",
+      severity: "win",
+      tags: ["ai-agent","techcrunch"],
+      body: "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale.",
+      sources: [
+        { title: "TechCrunch", url: "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/" }
+      ],
+      xAccounts: [],
+    },
+
+    {
+      id: "2026-12-01-securing-the-enterprise-with-ai-detectio",
+      title: "Securing the enterprise with AI detection and response",
+      date: "2026-12-01",
+      category: "tool",
+      severity: "tool",
+      tags: ["ai-agent","mit-technology-review"],
+      body: "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities,...",
+      sources: [
+        { title: "MIT Technology Review", url: "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/" }
+      ],
+      xAccounts: [],
+    },
+
+    {
+      id: "2026-12-01-raising-the-stakes-for-enterprise-networ",
+      title: "Raising the stakes for enterprise networks with AI modernization",
+      date: "2026-12-01",
+      category: "win",
+      severity: "win",
+      tags: ["ai-agent","mit-technology-review"],
+      body: "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more network traffic tha...",
+      sources: [
+        { title: "MIT Technology Review", url: "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/" }
+      ],
+      xAccounts: [],
+    },
+
+    {
+      id: "2026-12-01-nvidia-geonemo-helps-developers-build-ag",
+      title: "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
+      date: "2026-12-01",
+      category: "tool",
+      severity: "tool",
+      tags: ["foundation-model","nvidia"],
+      body: "Satellite data helps communities detect wildfires, monitor crops and respond to disasters, but turning observations into actionable insights can take hours or days, delaying response and potentially putting lives at risk. NVIDIA GeoNeMo is a new open toolkit that helps developers build geospatial...",
+      sources: [
+        { title: "NVIDIA", url: "https://blogs.nvidia.com/blog/geonemo-open-toolkit/" }
       ],
       xAccounts: [],
     },
