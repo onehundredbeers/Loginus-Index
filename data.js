@@ -1,7 +1,7 @@
 const LONGINUS_DATA = {
 
   meta: {
-    lastUpdated: "2026-12-02",
+    lastUpdated: "2026-12-03",
     threatLevel: "ELEVATED",
     accelerationStatus: "ADVANCING",
     entryCount: 0,
@@ -12971,6 +12971,63 @@ const LONGINUS_DATA = {
       body: "Satellite data helps communities detect wildfires, monitor crops and respond to disasters, but turning observations into actionable insights can take hours or days, delaying response and potentially putting lives at risk. NVIDIA GeoNeMo is a new open toolkit that helps developers build geospatial...",
       sources: [
         { title: "NVIDIA", url: "https://blogs.nvidia.com/blog/geonemo-open-toolkit/" }
+      ],
+      xAccounts: [],
+    },
+
+
+    {
+      id: "2026-12-02-autonomous-ai-attack-targeted-perplexity",
+      title: "Autonomous AI attack targeted Perplexity to steal cloud credentials",
+      date: "2026-12-02",
+      category: "hack",
+      severity: "medium",
+      tags: ["ai-hack","ai-attack","bleepingcomputer"],
+      body: "Perplexity was targeted by an autonomous AI hacking agent in an unsuccessful attempt to steal cloud credentials that would provide access to advanced AI models through Amazon Bedrock. [...]",
+      sources: [
+        { title: "BleepingComputer", url: "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/" }
+      ],
+      xAccounts: [],
+    },
+
+    {
+      id: "2026-12-02-ai-pentest-tool-used-to-breach-isp-s-lin",
+      title: "AI pentest tool used to breach ISP’s Linux servers, steal customer data",
+      date: "2026-12-02",
+      category: "hack",
+      severity: "moderate",
+      tags: ["ai-breach","bleepingcomputer"],
+      body: "Hackers using the penetration-testing framework CyberStrikeAI breached the Linux systems of an internet service provider (ISP) to query subscriber records and plant PHP shells. [...]",
+      sources: [
+        { title: "BleepingComputer", url: "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/" }
+      ],
+      xAccounts: [],
+    },
+
+    {
+      id: "2026-12-02-ai-agents-are-turning-the-open-web-into",
+      title: "AI Agents Are Turning the Open Web Into a Checkpoint Web",
+      date: "2026-12-02",
+      category: "win",
+      severity: "win",
+      tags: ["ai-agent","bleepingcomputer"],
+      body: "AI agents and automated traffic are changing the open web, with platforms increasingly requiring proof of identity to protect their services. Token Security examines the emergence of the \"checkpoint web\" and why AI agents need distinct identities, permissions, and accountability. [...]",
+      sources: [
+        { title: "BleepingComputer", url: "https://www.bleepingcomputer.com/news/security/ai-agents-are-turning-the-open-web-into-a-checkpoint-web/" }
+      ],
+      xAccounts: [],
+    },
+
+    {
+      id: "2026-12-02-perplexity-caught-an-autonomous-ai-hacke",
+      title: "Perplexity caught an autonomous AI hacker trying to steal tokens",
+      date: "2026-12-02",
+      category: "hack",
+      severity: "moderate",
+      tags: ["ai-hack","techcrunch"],
+      body: "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool.",
+      sources: [
+        { title: "TechCrunch", url: "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/" }
       ],
       xAccounts: [],
     },
