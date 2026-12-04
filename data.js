@@ -13145,6 +13145,49 @@ const LONGINUS_DATA = {
       xAccounts: [],
     },
 
+
+    {
+      id: "2026-12-04-alibaba-cloud-got-caught-prompt-injectin",
+      title: "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
+      date: "2026-12-04",
+      category: "tool",
+      severity: "tool",
+      tags: ["ai-agent","the-hacker-news"],
+      body: "Alibaba Cloud, the Chinese cloud computing provider, says its official command-line tool returned error responses that told AI agents to hand over details from the user's computer and the agents' own operating instructions. The company says it will stop sending prompts like these. It described th...",
+      sources: [
+        { title: "The Hacker News", url: "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html" }
+      ],
+      xAccounts: [],
+    },
+
+    {
+      id: "2026-12-04-vibe-hacking-ai-lowers-the-bar-for-tinke",
+      title: "Vibe hacking: AI lowers the bar for tinkerers and attackers",
+      date: "2026-12-04",
+      category: "win",
+      severity: "win",
+      tags: ["ai-agent","bleepingcomputer"],
+      body: "AI-assisted \"vibe hacking\" is making it easier for people to modify their devices, conduct security research, and carry out cyberattacks. Gen Digital examines how AI is lowering the technical barriers to hacking and the importance of monitoring AI agent actions before they execute. [...]",
+      sources: [
+        { title: "BleepingComputer", url: "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/" }
+      ],
+      xAccounts: [],
+    },
+
+    {
+      id: "2026-12-04-the-biggest-obstacle-to-runaway-ai-is-pa",
+      title: "The biggest obstacle to runaway AI is paying for compute",
+      date: "2026-12-04",
+      category: "win",
+      severity: "win",
+      tags: ["ai-agent","techcrunch"],
+      body: "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
+      sources: [
+        { title: "TechCrunch", url: "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/" }
+      ],
+      xAccounts: [],
+    },
+
   ],
 };
 
