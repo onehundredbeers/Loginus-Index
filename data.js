@@ -1,7 +1,7 @@
 const LONGINUS_DATA = {
 
   meta: {
-    lastUpdated: "2026-12-03",
+    lastUpdated: "2026-12-04",
     threatLevel: "ELEVATED",
     accelerationStatus: "ADVANCING",
     entryCount: 0,
@@ -13028,6 +13028,119 @@ const LONGINUS_DATA = {
       body: "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool.",
       sources: [
         { title: "TechCrunch", url: "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/" }
+      ],
+      xAccounts: [],
+    },
+
+
+    {
+      id: "2026-12-03-threatsday-ai-attacks-hit-100-firms-gpu",
+      title: "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
+      date: "2026-12-03",
+      category: "hack",
+      severity: "moderate",
+      tags: ["ai-attack","the-hacker-news"],
+      body: "It takes months to build trust with a business. It takes a few minutes for a bot to find a vulnerable server. Criminals are making money at both speeds, and this week's stories show just how differently they go about it. Some are using AI to collect and sort stolen credentials. Others are hiding ...",
+      sources: [
+        { title: "The Hacker News", url: "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html" }
+      ],
+      xAccounts: [],
+    },
+
+    {
+      id: "2026-12-03-fake-mcp-servers-on-github-target-claude",
+      title: "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
+      date: "2026-12-03",
+      category: "tool",
+      severity: "tool",
+      tags: ["ai-coding","the-hacker-news"],
+      body: "Malicious MCP servers on GitHub run a stealer and a clipboard hijacker on Windows the moment an AI coding agent starts them, the application-security firm Apiiro reported last week. The servers pose as tools for the Lighter and Aster crypto exchanges, and a user has to clone one from GitHub and p...",
+      sources: [
+        { title: "The Hacker News", url: "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html" }
+      ],
+      xAccounts: [],
+    },
+
+    {
+      id: "2026-12-04-doordash-discloses-data-breach-caused-by",
+      title: "DoorDash discloses data breach caused by AI-powered cyberattack",
+      date: "2026-12-04",
+      category: "tool",
+      severity: "tool",
+      tags: ["ai-tool","bleepingcomputer"],
+      body: "DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company's systems and steal customer information. [...]",
+      sources: [
+        { title: "BleepingComputer", url: "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/" }
+      ],
+      xAccounts: [],
+    },
+
+    {
+      id: "2026-12-03-vibe-coding-startups-look-to-advertising",
+      title: "Vibe-coding startups look to advertising for growth, but spam risks loom",
+      date: "2026-12-03",
+      category: "win",
+      severity: "win",
+      tags: ["ai-coding","techcrunch"],
+      body: "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
+      sources: [
+        { title: "TechCrunch", url: "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/" }
+      ],
+      xAccounts: [],
+    },
+
+    {
+      id: "2026-12-03-huang-explains-why-nvidia-banned-megaspe",
+      title: "Huang explains why Nvidia banned Megaspeed in June 2025",
+      date: "2026-12-03",
+      category: "win",
+      severity: "win",
+      tags: ["ai-chip","techcrunch"],
+      body: "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers.",
+      sources: [
+        { title: "TechCrunch", url: "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/" }
+      ],
+      xAccounts: [],
+    },
+
+    {
+      id: "2026-12-03-dew-s-new-web-browser-is-an-arc-alternat",
+      title: "Dew’s new web browser is an Arc alternative with AI agents",
+      date: "2026-12-03",
+      category: "win",
+      severity: "win",
+      tags: ["ai-agent","techcrunch"],
+      body: "Dew's new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned.",
+      sources: [
+        { title: "TechCrunch", url: "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/" }
+      ],
+      xAccounts: [],
+    },
+
+    {
+      id: "2026-12-03-nvidia-s-rory-kelleher-in-healthcare-ai",
+      title: "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
+      date: "2026-12-03",
+      category: "win",
+      severity: "win",
+      tags: ["ai-agent","nvidia"],
+      body: "At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more care and more breakthroughs for every patient, NVIDIA’s Rory Kelleher said in a healthcare spotlight session Wednesday at NVIDIA GTC Washington, D.C. Kelleher...",
+      sources: [
+        { title: "NVIDIA", url: "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/" }
+      ],
+      xAccounts: [],
+    },
+
+    {
+      id: "2026-12-03-hypertransport-amortized-conditioning-of",
+      title: "HyperTransport: Amortized Conditioning of T2I Generative Models",
+      date: "2026-12-03",
+      category: "win",
+      severity: "win",
+      tags: ["foundation-model","apple-ml"],
+      body: "As foundation models grow in capability, the ability to efficiently and reliably control their behavior becomes critical. Fine-tuning these models can be costly, and while prompting can be practical for controllability, it offers no continuous, interpretable control over the strength of a request...",
+      sources: [
+        { title: "Apple ML", url: "https://machinelearning.apple.com/research/hypertransport-amortized-conditioning" }
       ],
       xAccounts: [],
     },
