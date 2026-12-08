@@ -1,7 +1,7 @@
 const LONGINUS_DATA = {
 
   meta: {
-    lastUpdated: "2026-12-04",
+    lastUpdated: "2026-12-08",
     threatLevel: "ELEVATED",
     accelerationStatus: "ADVANCING",
     entryCount: 0,
@@ -13184,6 +13184,49 @@ const LONGINUS_DATA = {
       body: "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
       sources: [
         { title: "TechCrunch", url: "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/" }
+      ],
+      xAccounts: [],
+    },
+
+
+    {
+      id: "2026-12-08-inco-ai-wants-to-speed-up-ai-inference-u",
+      title: "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+      date: "2026-12-08",
+      category: "win",
+      severity: "win",
+      tags: ["ai-agent","techcrunch"],
+      body: "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting that its hard-earned engineering know-how will keep it ahead.",
+      sources: [
+        { title: "TechCrunch", url: "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/" }
+      ],
+      xAccounts: [],
+    },
+
+    {
+      id: "2026-12-07-unify-multi-service-authentication-for-a",
+      title: "Unify multi-service authentication for AI agents with AgentCore Gateway",
+      date: "2026-12-07",
+      category: "win",
+      severity: "win",
+      tags: ["ai-agent","aws-ml"],
+      body: "If you build AI agents that reach multiple backend services, you juggle a different credential for each one. Amazon Bedrock AgentCore Gateway unifies them behind a single MCP endpoint using three outbound authentication strategies (3LO, 2LO, and IAM), so your agent code handles no credentials.",
+      sources: [
+        { title: "AWS ML", url: "https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway/" }
+      ],
+      xAccounts: [],
+    },
+
+    {
+      id: "2026-12-07-best-practices-for-reducing-image-summar",
+      title: "Best practices for reducing image summarization costs with prompt engineering strategies",
+      date: "2026-12-07",
+      category: "win",
+      severity: "win",
+      tags: ["inference-cost","aws-ml"],
+      body: "These prompt engineering strategies reduced image summarization inference costs while improving quality: task decomposition, anti-fabrication guardrails, and tier-specific prompt tuning. The post also shares a multi-judge evaluation framework for validating quality improvements in vision-language...",
+      sources: [
+        { title: "AWS ML", url: "https://aws.amazon.com/blogs/machine-learning/best-practices-for-reducing-image-summarization-costs-with-prompt-engineering-strategies/" }
       ],
       xAccounts: [],
     },
