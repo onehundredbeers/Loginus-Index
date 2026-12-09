@@ -13316,6 +13316,49 @@ const LONGINUS_DATA = {
       xAccounts: [],
     },
 
+
+    {
+      id: "2026-12-09-clickfix-attacks-install-opencode-ai-age",
+      title: "ClickFix attacks install OpenCode AI agent to steal victim’s data",
+      date: "2026-12-09",
+      category: "win",
+      severity: "win",
+      tags: ["ai-agent","bleepingcomputer"],
+      body: "A ClickFix campaign targeting cryptocurrency users abuses the legitimate OpenCode app to deliver malicious instructions to AI agents through scripts installed on compromised Windows systems. [...]",
+      sources: [
+        { title: "BleepingComputer", url: "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/" }
+      ],
+      xAccounts: [],
+    },
+
+    {
+      id: "2026-12-09-ai-drug-discovery-startup-valkai-hits-1",
+      title: "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+      date: "2026-12-09",
+      category: "win",
+      severity: "win",
+      tags: ["ai-drug","techcrunch"],
+      body: "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
+      sources: [
+        { title: "TechCrunch", url: "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/" }
+      ],
+      xAccounts: [],
+    },
+
+    {
+      id: "2026-12-09-as-google-launches-its-ai-agent-minis-me",
+      title: "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+      date: "2026-12-09",
+      category: "tool",
+      severity: "win",
+      tags: ["ai-agent","techcrunch"],
+      body: "The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI assistant.",
+      sources: [
+        { title: "TechCrunch", url: "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/" }
+      ],
+      xAccounts: [],
+    },
+
   ],
 };
 
