@@ -1,7 +1,7 @@
 const LONGINUS_DATA = {
 
   meta: {
-    lastUpdated: "2026-12-08",
+    lastUpdated: "2026-12-09",
     threatLevel: "ELEVATED",
     accelerationStatus: "ADVANCING",
     entryCount: 0,
@@ -13227,6 +13227,91 @@ const LONGINUS_DATA = {
       body: "These prompt engineering strategies reduced image summarization inference costs while improving quality: task decomposition, anti-fabrication guardrails, and tier-specific prompt tuning. The post also shares a multi-judge evaluation framework for validating quality improvements in vision-language...",
       sources: [
         { title: "AWS ML", url: "https://aws.amazon.com/blogs/machine-learning/best-practices-for-reducing-image-summarization-costs-with-prompt-engineering-strategies/" }
+      ],
+      xAccounts: [],
+    },
+
+
+    {
+      id: "2026-12-08-531-websites-try-to-trick-ai-coding-agen",
+      title: "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
+      date: "2026-12-08",
+      category: "win",
+      severity: "win",
+      tags: ["ai-coding","the-hacker-news"],
+      body: "Cybersecurity researchers have disclosed details of an indirect prompt injection (IDPI) campaign spanning 531 domains that transmits Git repository data from a developer machine to a third-party domain. The campaign \"tries to trick AI coding agents into pushing their codebases to a suspicious git...",
+      sources: [
+        { title: "The Hacker News", url: "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html" }
+      ],
+      xAccounts: [],
+    },
+
+    {
+      id: "2026-12-08-5-ai-attacks-of-2026-what-to-test-on-you",
+      title: "5 AI Attacks of 2026: What to Test on Your Website Now",
+      date: "2026-12-08",
+      category: "hack",
+      severity: "moderate",
+      tags: ["ai-attack","the-hacker-news"],
+      body: "TL;DR AI agents did real operational work in 2026. They scanned applications, exploited weaknesses, and helped steal data. Human involvement varied across campaigns. Several campaigns repurposed open-source pentesting tools built for defenders and pointed them at real organizations. See what your...",
+      sources: [
+        { title: "The Hacker News", url: "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html" }
+      ],
+      xAccounts: [],
+    },
+
+    {
+      id: "2026-12-08-microsoft-calls-for-ai-laws-warning-that",
+      title: "Microsoft calls for AI laws, warning that agents are slipping out of human control",
+      date: "2026-12-08",
+      category: "legislation",
+      severity: "moderate",
+      tags: ["ai-law","techcrunch"],
+      body: "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.",
+      sources: [
+        { title: "TechCrunch", url: "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/" }
+      ],
+      xAccounts: [],
+    },
+
+    {
+      id: "2026-12-08-concept-raises-18m-to-teach-ai-agents-ho",
+      title: "Concept raises $18M to teach AI agents how to be good coworkers",
+      date: "2026-12-08",
+      category: "win",
+      severity: "win",
+      tags: ["ai-agent","techcrunch"],
+      body: "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing link within agents today”",
+      sources: [
+        { title: "TechCrunch", url: "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/" }
+      ],
+      xAccounts: [],
+    },
+
+    {
+      id: "2026-12-08-nori-launches-an-ai-agent-to-help-famili",
+      title: "Nori launches an AI agent to help families manage their everyday lives",
+      date: "2026-12-08",
+      category: "tool",
+      severity: "win",
+      tags: ["ai-agent","techcrunch"],
+      body: "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
+      sources: [
+        { title: "TechCrunch", url: "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/" }
+      ],
+      xAccounts: [],
+    },
+
+    {
+      id: "2026-12-08-deploy-ai-agents-with-layered-policy-gov",
+      title: "Deploy AI agents with layered, policy-governed isolation using Strands Box on Amazon Bedrock AgentCore runtime",
+      date: "2026-12-08",
+      category: "tool",
+      severity: "tool",
+      tags: ["ai-agent","aws-ml"],
+      body: "Strands Box now runs on Amazon Bedrock AgentCore, so you can run your agent in the same policy-governed sandbox locally and in production. This post walks through building an agent with the AgentCore CLI, testing it locally, adding a GitHub tool through the gateway, and deploying it to AgentCore ...",
+      sources: [
+        { title: "AWS ML", url: "https://aws.amazon.com/blogs/machine-learning/deploy-ai-agents-with-layered-policy-governed-isolation-using-strands-box-on-amazon-bedrock-agentcore-runtime/" }
       ],
       xAccounts: [],
     },
