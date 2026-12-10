@@ -1,7 +1,7 @@
 const LONGINUS_DATA = {
 
   meta: {
-    lastUpdated: "2026-12-09",
+    lastUpdated: "2026-12-10",
     threatLevel: "ELEVATED",
     accelerationStatus: "ADVANCING",
     entryCount: 0,
@@ -13355,6 +13355,21 @@ const LONGINUS_DATA = {
       body: "The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI assistant.",
       sources: [
         { title: "TechCrunch", url: "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/" }
+      ],
+      xAccounts: [],
+    },
+
+
+    {
+      id: "2026-12-09-ai-agents-need-persistent-awareness-not",
+      title: "AI Agents Need Persistent Awareness, Not Just External Memory",
+      date: "2026-12-09",
+      category: "win",
+      severity: "win",
+      tags: ["ai-agent","apple-ml"],
+      body: "Agentic AI systems are increasingly expected to operate over long horizons, yet current architectures lack a scalable mechanism for maintaining awareness of past interactions. We formalize awareness of the past as an agent’s ability to condition its behavior on a structured, selective representat...",
+      sources: [
+        { title: "Apple ML", url: "https://machinelearning.apple.com/research/persistent-awareness-external-memory" }
       ],
       xAccounts: [],
     },
