@@ -1,7 +1,7 @@
 const LONGINUS_DATA = {
 
   meta: {
-    lastUpdated: "2026-12-10",
+    lastUpdated: "2026-12-11",
     threatLevel: "ELEVATED",
     accelerationStatus: "ADVANCING",
     entryCount: 0,
@@ -13370,6 +13370,77 @@ const LONGINUS_DATA = {
       body: "Agentic AI systems are increasingly expected to operate over long horizons, yet current architectures lack a scalable mechanism for maintaining awareness of past interactions. We formalize awareness of the past as an agent’s ability to condition its behavior on a structured, selective representat...",
       sources: [
         { title: "Apple ML", url: "https://machinelearning.apple.com/research/persistent-awareness-external-memory" }
+      ],
+      xAccounts: [],
+    },
+
+
+    {
+      id: "2026-12-10-hackers-turn-opencode-ai-coding-agent-in",
+      title: "Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs",
+      date: "2026-12-10",
+      category: "tool",
+      severity: "tool",
+      tags: ["ai-coding","the-hacker-news"],
+      body: "Microsoft haș disclosed details of a ClickFix campaign targeting cryptocurrency users to install a malicious browser extension and abuse a legitimate artificial intelligence (AI) coding agent. \"The campaign uses a fake CAPTCHA to instruct targets to paste a PowerShell command into the Windows Run...",
+      sources: [
+        { title: "The Hacker News", url: "https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html" }
+      ],
+      xAccounts: [],
+    },
+
+    {
+      id: "2026-12-10-instinct-brings-its-ai-agent-to-google-m",
+      title: "Instinct brings its AI agent to Google Messages with RCS support",
+      date: "2026-12-10",
+      category: "win",
+      severity: "win",
+      tags: ["ai-agent","techcrunch"],
+      body: "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
+      sources: [
+        { title: "TechCrunch", url: "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/" }
+      ],
+      xAccounts: [],
+    },
+
+    {
+      id: "2026-12-10-palantir-alums-hit-1-35b-valuation-betti",
+      title: "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+      date: "2026-12-10",
+      category: "tool",
+      severity: "tool",
+      tags: ["ai-coding","techcrunch"],
+      body: "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.",
+      sources: [
+        { title: "TechCrunch", url: "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/" }
+      ],
+      xAccounts: [],
+    },
+
+    {
+      id: "2026-12-10-into-the-omniverse-how-developers-turn-i",
+      title: "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
+      date: "2026-12-10",
+      category: "win",
+      severity: "win",
+      tags: ["ai-agent","nvidia"],
+      body: "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI models with NVIDIA Omniverse libraries to help carry out that work — building applications for expl...",
+      sources: [
+        { title: "NVIDIA", url: "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/" }
+      ],
+      xAccounts: [],
+    },
+
+    {
+      id: "2026-12-10-from-approval-to-enforcement-how-hyland",
+      title: "From approval to enforcement: How Hyland and AWS built AI agent governance with AgentCore",
+      date: "2026-12-10",
+      category: "win",
+      severity: "win",
+      tags: ["ai-agent","aws-ml"],
+      body: "Hyland and AWS built and tested a prototype on Amazon Bedrock AgentCore that gives each AI agent version a signed, committee-approved passport and checks it on every call. See what a passport is, how a call passes two governance checkpoints, and how to pause or revoke one agent version without st...",
+      sources: [
+        { title: "AWS ML", url: "https://aws.amazon.com/blogs/machine-learning/from-approval-to-enforcement-how-hyland-and-aws-built-ai-agent-governance-with-agentcore/" }
       ],
       xAccounts: [],
     },
