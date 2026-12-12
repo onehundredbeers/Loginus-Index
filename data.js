@@ -1,7 +1,7 @@
 const LONGINUS_DATA = {
 
   meta: {
-    lastUpdated: "2026-12-11",
+    lastUpdated: "2026-12-12",
     threatLevel: "ELEVATED",
     accelerationStatus: "ADVANCING",
     entryCount: 0,
@@ -13441,6 +13441,63 @@ const LONGINUS_DATA = {
       body: "Hyland and AWS built and tested a prototype on Amazon Bedrock AgentCore that gives each AI agent version a signed, committee-approved passport and checks it on every call. See what a passport is, how a call passes two governance checkpoints, and how to pause or revoke one agent version without st...",
       sources: [
         { title: "AWS ML", url: "https://aws.amazon.com/blogs/machine-learning/from-approval-to-enforcement-how-hyland-and-aws-built-ai-agent-governance-with-agentcore/" }
+      ],
+      xAccounts: [],
+    },
+
+
+    {
+      id: "2026-12-11-inside-pentera-apps-how-an-ai-agent-reas",
+      title: "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
+      date: "2026-12-11",
+      category: "win",
+      severity: "win",
+      tags: ["ai-agent","the-hacker-news"],
+      body: "Everything looked right. A television was listed at $599.99, the shopping cart showed the correct price, and checkout worked the way it should. But an AI agent testing the retail site challenged whether checkout would accept a different price supplied by the customer. It placed an order for 1 cen...",
+      sources: [
+        { title: "The Hacker News", url: "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html" }
+      ],
+      xAccounts: [],
+    },
+
+    {
+      id: "2026-12-11-gitlab-quietly-shipped-hidden-instructio",
+      title: "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
+      date: "2026-12-11",
+      category: "tool",
+      severity: "tool",
+      tags: ["ai-agent","ai-coding","the-hacker-news"],
+      body: "GitLab has been hiding instructions for AI coding agents inside issue and task pages, known in the product as work items, since its 19.2 release cycle in July. The hidden block ships in the product itself, and one of its instructions sends agents to a file on gitlab.com that the company can chang...",
+      sources: [
+        { title: "The Hacker News", url: "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html" }
+      ],
+      xAccounts: [],
+    },
+
+    {
+      id: "2026-12-11-ai-agent-instinct-rolls-out-its-own-app",
+      title: "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+      date: "2026-12-11",
+      category: "win",
+      severity: "win",
+      tags: ["ai-agent","techcrunch"],
+      body: "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
+      sources: [
+        { title: "TechCrunch", url: "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/" }
+      ],
+      xAccounts: [],
+    },
+
+    {
+      id: "2026-12-11-ai-is-infiltrating-ivf-we-don-t-know-if",
+      title: "AI is infiltrating IVF. We don’t know if it’s actually helping.",
+      date: "2026-12-11",
+      category: "tool",
+      severity: "tool",
+      tags: ["ai-tool","mit-technology-review"],
+      body: "Artificial intelligence is rapidly infiltrating medicine. AI tools are being used to transcribe doctor appointments, triage patients, and analyze scans. And they might even be able to help people have babies. That’s the hope of plenty of doctors and scientists exploring ways to improve IVF using ...",
+      sources: [
+        { title: "MIT Technology Review", url: "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/" }
       ],
       xAccounts: [],
     },
