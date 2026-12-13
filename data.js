@@ -1,7 +1,7 @@
 const LONGINUS_DATA = {
 
   meta: {
-    lastUpdated: "2026-12-12",
+    lastUpdated: "2026-12-13",
     threatLevel: "ELEVATED",
     accelerationStatus: "ADVANCING",
     entryCount: 0,
@@ -13498,6 +13498,35 @@ const LONGINUS_DATA = {
       body: "Artificial intelligence is rapidly infiltrating medicine. AI tools are being used to transcribe doctor appointments, triage patients, and analyze scans. And they might even be able to help people have babies. That’s the hope of plenty of doctors and scientists exploring ways to improve IVF using ...",
       sources: [
         { title: "MIT Technology Review", url: "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/" }
+      ],
+      xAccounts: [],
+    },
+
+
+    {
+      id: "2026-12-12-ai-powered-cyberattacks-can-be-disrupted",
+      title: "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+      date: "2026-12-12",
+      category: "win",
+      severity: "win",
+      tags: ["ai-agent","bleepingcomputer"],
+      body: "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driven cyberattacks. [...]",
+      sources: [
+        { title: "BleepingComputer", url: "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/" }
+      ],
+      xAccounts: [],
+    },
+
+    {
+      id: "2026-12-12-ex-openai-and-anthropic-safety-insiders",
+      title: "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      date: "2026-12-12",
+      category: "legislation",
+      severity: "moderate",
+      tags: ["ai-safety","techcrunch"],
+      body: "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+      sources: [
+        { title: "TechCrunch", url: "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/" }
       ],
       xAccounts: [],
     },
