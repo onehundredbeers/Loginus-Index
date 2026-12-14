@@ -1,7 +1,7 @@
 const LONGINUS_DATA = {
 
   meta: {
-    lastUpdated: "2026-12-13",
+    lastUpdated: "2026-12-14",
     threatLevel: "ELEVATED",
     accelerationStatus: "ADVANCING",
     entryCount: 0,
@@ -13527,6 +13527,21 @@ const LONGINUS_DATA = {
       body: "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
       sources: [
         { title: "TechCrunch", url: "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/" }
+      ],
+      xAccounts: [],
+    },
+
+
+    {
+      id: "2026-12-13-claude-users-biggest-request-is-ai-safet",
+      title: "Claude users’ biggest request is AI safety",
+      date: "2026-12-13",
+      category: "hack",
+      severity: "moderate",
+      tags: ["ai-safety","techcrunch"],
+      body: "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+      sources: [
+        { title: "TechCrunch", url: "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/" }
       ],
       xAccounts: [],
     },
