@@ -1,7 +1,7 @@
 const LONGINUS_DATA = {
 
   meta: {
-    lastUpdated: "2026-12-14",
+    lastUpdated: "2026-12-15",
     threatLevel: "ELEVATED",
     accelerationStatus: "ADVANCING",
     entryCount: 0,
@@ -13542,6 +13542,49 @@ const LONGINUS_DATA = {
       body: "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
       sources: [
         { title: "TechCrunch", url: "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/" }
+      ],
+      xAccounts: [],
+    },
+
+
+    {
+      id: "2026-12-14--recap-microsoft-iis-0-day-iphone-spywar",
+      title: "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+      date: "2026-12-14",
+      category: "tool",
+      severity: "tool",
+      tags: ["ai-tool","the-hacker-news"],
+      body: "A lot of security advice boils down to checking who sent you something. This week, that wouldn't have helped much. Attackers used a plugin’s own notice board to spread malicious code. A cloud service asked an AI assistant to send over private data from a user’s computer. Some hardware wallets had...",
+      sources: [
+        { title: "The Hacker News", url: "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html" }
+      ],
+      xAccounts: [],
+    },
+
+    {
+      id: "2026-12-14-apple-says-siri-recap-and-live-rewind-wo",
+      title: "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+      date: "2026-12-14",
+      category: "tool",
+      severity: "tool",
+      tags: ["ai-tool","techcrunch"],
+      body: "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
+      sources: [
+        { title: "TechCrunch", url: "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/" }
+      ],
+      xAccounts: [],
+    },
+
+    {
+      id: "2026-12-14-kara-raises-8-2m-to-cool-ai-chips-with-l",
+      title: "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+      date: "2026-12-14",
+      category: "win",
+      severity: "win",
+      tags: ["ai-chip","techcrunch"],
+      body: "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
+      sources: [
+        { title: "TechCrunch", url: "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/" }
       ],
       xAccounts: [],
     },
