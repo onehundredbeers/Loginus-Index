@@ -1,7 +1,7 @@
 const LONGINUS_DATA = {
 
   meta: {
-    lastUpdated: "2026-12-15",
+    lastUpdated: "2026-12-16",
     threatLevel: "ELEVATED",
     accelerationStatus: "ADVANCING",
     entryCount: 0,
@@ -13585,6 +13585,119 @@ const LONGINUS_DATA = {
       body: "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
       sources: [
         { title: "TechCrunch", url: "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/" }
+      ],
+      xAccounts: [],
+    },
+
+
+    {
+      id: "2026-12-15-suspected-ai-agent-exploits-critical-cit",
+      title: "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
+      date: "2026-12-15",
+      category: "win",
+      severity: "win",
+      tags: ["ai-agent","the-hacker-news"],
+      body: "An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber. The vulnerability in question is CVE-2026-141110 (CVSS score: 9.4), which allows an unauthenticated attacker to bypass authentication ...",
+      sources: [
+        { title: "The Hacker News", url: "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html" }
+      ],
+      xAccounts: [],
+    },
+
+    {
+      id: "2026-12-15-a-new-kind-of-cyberattack-is-targeting-c",
+      title: "A new kind of cyberattack is targeting coding agents",
+      date: "2026-12-15",
+      category: "win",
+      severity: "win",
+      tags: ["ai-agent","techcrunch"],
+      body: "The virus works by altering a targets’ configuration files, which are read every time an AI agent begins a session.",
+      sources: [
+        { title: "TechCrunch", url: "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/" }
+      ],
+      xAccounts: [],
+    },
+
+    {
+      id: "2026-12-15-ai-agents-are-running-into-a-busywork-pr",
+      title: "AI agents are running into a busywork problem",
+      date: "2026-12-15",
+      category: "win",
+      severity: "win",
+      tags: ["ai-agent","techcrunch"],
+      body: "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.",
+      sources: [
+        { title: "TechCrunch", url: "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/" }
+      ],
+      xAccounts: [],
+    },
+
+    {
+      id: "2026-12-15-nvidia-reportedly-pauses-ai-chip-shipmen",
+      title: "Nvidia reportedly pauses AI chip shipments to China",
+      date: "2026-12-15",
+      category: "win",
+      severity: "win",
+      tags: ["ai-chip","techcrunch"],
+      body: "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws.",
+      sources: [
+        { title: "TechCrunch", url: "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/" }
+      ],
+      xAccounts: [],
+    },
+
+    {
+      id: "2026-12-15-freebuff-raises-15m-as-it-bets-ads-can-p",
+      title: "Freebuff raises $15M as it bets ads can pay for free AI tools",
+      date: "2026-12-15",
+      category: "tool",
+      severity: "tool",
+      tags: ["ai-tool","techcrunch"],
+      body: "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
+      sources: [
+        { title: "TechCrunch", url: "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/" }
+      ],
+      xAccounts: [],
+    },
+
+    {
+      id: "2026-12-15-uk-s-cma-orders-whatsapp-to-allow-other",
+      title: "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+      date: "2026-12-15",
+      category: "win",
+      severity: "win",
+      tags: ["ai-agent","techcrunch"],
+      body: "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues.",
+      sources: [
+        { title: "TechCrunch", url: "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/" }
+      ],
+      xAccounts: [],
+    },
+
+    {
+      id: "2026-12-15-building-robust-and-domain-adapted-tabul",
+      title: "Building Robust and Domain-Adapted Tabular Foundation Models",
+      date: "2026-12-15",
+      category: "win",
+      severity: "win",
+      tags: ["foundation-model","hugging-face"],
+      body: "Building Robust and Domain-Adapted Tabular Foundation Models",
+      sources: [
+        { title: "Hugging Face", url: "https://huggingface.co/blog/ibm-research/rad-tfm" }
+      ],
+      xAccounts: [],
+    },
+
+    {
+      id: "2026-12-15-harness-engineering-in-practice-moving-d",
+      title: "Harness engineering in practice: moving Deep Insight from development to production",
+      date: "2026-12-15",
+      category: "win",
+      severity: "win",
+      tags: ["ai-agent","aws-ml"],
+      body: "Moving an AI agent from prototype to production raises hard questions: where to run the code it generates, how to keep session state across components, and how to keep sensitive data off the internet. This post shares how Deep Insight answers them with code execution on AWS Fargate, Amazon S3 as ...",
+      sources: [
+        { title: "AWS ML", url: "https://aws.amazon.com/blogs/machine-learning/harness-engineering-in-practice-moving-deep-insight-from-development-to-production/" }
       ],
       xAccounts: [],
     },
