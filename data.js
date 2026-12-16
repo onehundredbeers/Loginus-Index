@@ -13702,6 +13702,49 @@ const LONGINUS_DATA = {
       xAccounts: [],
     },
 
+
+    {
+      id: "2026-12-16-cognition-acquires-zellic-its-second-cyb",
+      title: "Cognition acquires Zellic, its second cyber acquisition in as many months",
+      date: "2026-12-16",
+      category: "win",
+      severity: "win",
+      tags: ["ai-coding","techcrunch"],
+      body: "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
+      sources: [
+        { title: "TechCrunch", url: "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/" }
+      ],
+      xAccounts: [],
+    },
+
+    {
+      id: "2026-12-16-ramp-s-valuation-nearly-doubles-in-6-mon",
+      title: "Ramp’s valuation nearly doubles in 6 months with $3B raise",
+      date: "2026-12-16",
+      category: "tool",
+      severity: "tool",
+      tags: ["ai-tool","techcrunch"],
+      body: "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
+      sources: [
+        { title: "TechCrunch", url: "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/" }
+      ],
+      xAccounts: [],
+    },
+
+    {
+      id: "2026-12-16-trust-in-depth-at-work-let-agents-do-mor",
+      title: "Trust in Depth at work: Let agents do more, on your terms",
+      date: "2026-12-16",
+      category: "win",
+      severity: "win",
+      tags: ["ai-agent","aws-ml"],
+      body: "AI agents can now act on a company's behalf, and their value grows with the responsibility you can safely give them. Following one airline-rebooking rule through the four questions of Trust in Depth, this post shows how AWS Greenlight, AWS IAM for agents, and enforcement outside the agent let you...",
+      sources: [
+        { title: "AWS ML", url: "https://aws.amazon.com/blogs/machine-learning/trust-in-depth-at-work-let-agents-do-more-on-your-terms/" }
+      ],
+      xAccounts: [],
+    },
+
   ],
 };
 
