@@ -1,7 +1,7 @@
 const LONGINUS_DATA = {
 
   meta: {
-    lastUpdated: "2026-12-16",
+    lastUpdated: "2026-12-17",
     threatLevel: "ELEVATED",
     accelerationStatus: "ADVANCING",
     entryCount: 0,
@@ -13741,6 +13741,35 @@ const LONGINUS_DATA = {
       body: "AI agents can now act on a company's behalf, and their value grows with the responsibility you can safely give them. Following one airline-rebooking rule through the four questions of Trust in Depth, this post shows how AWS Greenlight, AWS IAM for agents, and enforcement outside the agent let you...",
       sources: [
         { title: "AWS ML", url: "https://aws.amazon.com/blogs/machine-learning/trust-in-depth-at-work-let-agents-do-more-on-your-terms/" }
+      ],
+      xAccounts: [],
+    },
+
+
+    {
+      id: "2026-12-17-us-justice-department-confirms-cyberatta",
+      title: "US Justice Department confirms cyberattack amid AI hacking wave",
+      date: "2026-12-17",
+      category: "hack",
+      severity: "moderate",
+      tags: ["ai-hack","bleepingcomputer"],
+      body: "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]",
+      sources: [
+        { title: "BleepingComputer", url: "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/" }
+      ],
+      xAccounts: [],
+    },
+
+    {
+      id: "2026-12-17-former-ai-researchers-allege-openai-and",
+      title: "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      date: "2026-12-17",
+      category: "hack",
+      severity: "moderate",
+      tags: ["ai-safety","techcrunch"],
+      body: "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
+      sources: [
+        { title: "TechCrunch", url: "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/" }
       ],
       xAccounts: [],
     },
