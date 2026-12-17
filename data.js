@@ -13774,6 +13774,35 @@ const LONGINUS_DATA = {
       xAccounts: [],
     },
 
+
+    {
+      id: "2026-12-17-ai-agents-at-fortune-500-firms-download",
+      title: "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
+      date: "2026-12-17",
+      category: "win",
+      severity: "win",
+      tags: ["ai-agent","the-hacker-news"],
+      body: "Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune 500 companies through their artificial intelligence (AI) agents without the need for compromising a single repository, modifying ...",
+      sources: [
+        { title: "The Hacker News", url: "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html" }
+      ],
+      xAccounts: [],
+    },
+
+    {
+      id: "2026-12-17-frontier-labs-aren-t-opening-up-ai-chatb",
+      title: "Frontier labs aren’t opening up AI chatbots for user safety testing",
+      date: "2026-12-17",
+      category: "hack",
+      severity: "moderate",
+      tags: ["ai-safety","techcrunch"],
+      body: "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
+      sources: [
+        { title: "TechCrunch", url: "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/" }
+      ],
+      xAccounts: [],
+    },
+
   ],
 };
 
