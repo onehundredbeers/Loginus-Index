@@ -1,7 +1,7 @@
 const LONGINUS_DATA = {
 
   meta: {
-    lastUpdated: "2026-12-17",
+    lastUpdated: "2026-12-18",
     threatLevel: "ELEVATED",
     accelerationStatus: "ADVANCING",
     entryCount: 0,
@@ -13799,6 +13799,49 @@ const LONGINUS_DATA = {
       body: "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
       sources: [
         { title: "TechCrunch", url: "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/" }
+      ],
+      xAccounts: [],
+    },
+
+
+    {
+      id: "2026-12-17-nvidia-s-board-told-to-testify-publicly",
+      title: "Nvidia’s board told to testify publicly about chip smuggling next year",
+      date: "2026-12-17",
+      category: "win",
+      severity: "win",
+      tags: ["ai-chip","techcrunch"],
+      body: "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
+      sources: [
+        { title: "TechCrunch", url: "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/" }
+      ],
+      xAccounts: [],
+    },
+
+    {
+      id: "2026-12-17-into-the-omniverse-how-developers-turn-i",
+      title: "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
+      date: "2026-12-17",
+      category: "win",
+      severity: "win",
+      tags: ["ai-agent","nvidia"],
+      body: "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI models with NVIDIA Omniverse libraries to help carry out that work — building applications for expl...",
+      sources: [
+        { title: "NVIDIA", url: "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/" }
+      ],
+      xAccounts: [],
+    },
+
+    {
+      id: "2026-12-17-from-baseline-to-best-model-customizing",
+      title: "From baseline to best model: Customizing and hosting models with SageMaker AI optimizer",
+      date: "2026-12-17",
+      category: "win",
+      severity: "win",
+      tags: ["ai-agent","aws-ml"],
+      body: "Amazon SageMaker AI optimizer is a new agentic experience in Amazon SageMaker AI. You describe your task and quality bar, and an AI agent proposes a plan, tests off-the-shelf models, and runs experiments from prompt optimization to fine-tuning. This post walks through its fine-tuning, leaderboard...",
+      sources: [
+        { title: "AWS ML", url: "https://aws.amazon.com/blogs/machine-learning/from-baseline-to-best-model-customizing-and-hosting-models-with-sagemaker-ai-optimizer/" }
       ],
       xAccounts: [],
     },
