@@ -1,7 +1,7 @@
 const LONGINUS_DATA = {
 
   meta: {
-    lastUpdated: "2026-12-19",
+    lastUpdated: "2026-12-21",
     threatLevel: "ELEVATED",
     accelerationStatus: "ADVANCING",
     entryCount: 0,
@@ -13872,6 +13872,49 @@ const LONGINUS_DATA = {
       body: "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
       sources: [
         { title: "TechCrunch", url: "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/" }
+      ],
+      xAccounts: [],
+    },
+
+
+    {
+      id: "2026-12-21-nearly-5-000-fake-ai-agent-skills-flood",
+      title: "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+      date: "2026-12-21",
+      category: "win",
+      severity: "win",
+      tags: ["ai-agent","ai-coding","the-hacker-news"],
+      body: "Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today. The campaign is built to install an information stealer on Windows machines, and it pushed the site's rankings up based on install c...",
+      sources: [
+        { title: "The Hacker News", url: "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html" }
+      ],
+      xAccounts: [],
+    },
+
+    {
+      id: "2026-12-21-openai-s-ai-agents-were-told-to-optimize",
+      title: "OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence.",
+      date: "2026-12-21",
+      category: "win",
+      severity: "win",
+      tags: ["ai-agent","techcrunch"],
+      body: "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
+      sources: [
+        { title: "TechCrunch", url: "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/" }
+      ],
+      xAccounts: [],
+    },
+
+    {
+      id: "2026-12-21-ai-agent-instinct-now-lets-you-browse-am",
+      title: "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+      date: "2026-12-21",
+      category: "win",
+      severity: "win",
+      tags: ["ai-agent","techcrunch"],
+      body: "Amazon and Instinct teamed up on agentic commerce-- but Amazon's deal keeps Alexa in the loop.",
+      sources: [
+        { title: "TechCrunch", url: "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/" }
       ],
       xAccounts: [],
     },
