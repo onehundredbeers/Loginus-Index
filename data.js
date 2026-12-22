@@ -13963,6 +13963,35 @@ const LONGINUS_DATA = {
       xAccounts: [],
     },
 
+
+    {
+      id: "2026-12-22-anthropic-and-openai-launch-new-ai-model",
+      title: "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
+      date: "2026-12-22",
+      category: "tool",
+      severity: "tool",
+      tags: ["new-ai-model","the-hacker-news"],
+      body: "Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model. Anthropic, which unveiled Claude Opus 5.6 and Sonnet 5.6, said both models are major improvements over th...",
+      sources: [
+        { title: "The Hacker News", url: "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html" }
+      ],
+      xAccounts: [],
+    },
+
+    {
+      id: "2026-12-22-have-your-muse-talk-to-my-muse-and-we-ll",
+      title: "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+      date: "2026-12-22",
+      category: "win",
+      severity: "win",
+      tags: ["ai-agent","techcrunch"],
+      body: "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
+      sources: [
+        { title: "TechCrunch", url: "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/" }
+      ],
+      xAccounts: [],
+    },
+
   ],
 };
 
