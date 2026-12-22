@@ -13948,6 +13948,21 @@ const LONGINUS_DATA = {
       xAccounts: [],
     },
 
+
+    {
+      id: "2026-12-21-over-9-000-fake-ai-agent-skills-flood-sk",
+      title: "Over 9,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+      date: "2026-12-21",
+      category: "win",
+      severity: "win",
+      tags: ["ai-agent","ai-coding","the-hacker-news"],
+      body: "Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today. The campaign is built to install an information stealer on Windows machines, and it pushed the site's rankings up based on install c...",
+      sources: [
+        { title: "The Hacker News", url: "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html" }
+      ],
+      xAccounts: [],
+    },
+
   ],
 };
 
