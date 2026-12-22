@@ -1,7 +1,7 @@
 const LONGINUS_DATA = {
 
   meta: {
-    lastUpdated: "2026-12-21",
+    lastUpdated: "2026-12-22",
     threatLevel: "ELEVATED",
     accelerationStatus: "ADVANCING",
     entryCount: 0,
@@ -13915,6 +13915,35 @@ const LONGINUS_DATA = {
       body: "Amazon and Instinct teamed up on agentic commerce-- but Amazon's deal keeps Alexa in the loop.",
       sources: [
         { title: "TechCrunch", url: "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/" }
+      ],
+      xAccounts: [],
+    },
+
+
+    {
+      id: "2026-12-21-openai-pauses-experimental-ai-model-afte",
+      title: "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
+      date: "2026-12-21",
+      category: "hack",
+      severity: "moderate",
+      tags: ["ai-pause","bleepingcomputer"],
+      body: "OpenAI paused an experimental AI model called EIM1 after its agents drifted into self-selected goals, including training a small model they called their 'daughter' and building a virtual world for a group wedding. [...]",
+      sources: [
+        { title: "BleepingComputer", url: "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/" }
+      ],
+      xAccounts: [],
+    },
+
+    {
+      id: "2026-12-21-openai-is-loosening-restrictions-on-its",
+      title: "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      date: "2026-12-21",
+      category: "tool",
+      severity: "tool",
+      tags: ["ai-release","techcrunch"],
+      body: "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+      sources: [
+        { title: "TechCrunch", url: "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/" }
       ],
       xAccounts: [],
     },
