@@ -13992,6 +13992,63 @@ const LONGINUS_DATA = {
       xAccounts: [],
     },
 
+
+    {
+      id: "2026-12-22-german-police-investigate-teen-behind-ai",
+      title: "German police investigate teen behind AI-built Prime Market drug platform",
+      date: "2026-12-22",
+      category: "win",
+      severity: "win",
+      tags: ["ai-agent","bleepingcomputer"],
+      body: "German authorities have identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI agents. [...]",
+      sources: [
+        { title: "BleepingComputer", url: "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/" }
+      ],
+      xAccounts: [],
+    },
+
+    {
+      id: "2026-12-22-vercel-removes-9-100-malicious-ai-skills",
+      title: "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
+      date: "2026-12-22",
+      category: "win",
+      severity: "win",
+      tags: ["ai-agent","bleepingcomputer"],
+      body: "Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox sessions. [...]",
+      sources: [
+        { title: "BleepingComputer", url: "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/" }
+      ],
+      xAccounts: [],
+    },
+
+    {
+      id: "2026-12-22-ai-agents-are-asking-questions-about-the",
+      title: "AI agents are asking questions about their consciousness",
+      date: "2026-12-22",
+      category: "win",
+      severity: "win",
+      tags: ["ai-agent","techcrunch"],
+      body: "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.",
+      sources: [
+        { title: "TechCrunch", url: "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/" }
+      ],
+      xAccounts: [],
+    },
+
+    {
+      id: "2026-12-22-cognition-brings-its-ai-coding-agent-dev",
+      title: "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      date: "2026-12-22",
+      category: "win",
+      severity: "win",
+      tags: ["ai-coding","techcrunch"],
+      body: "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+      sources: [
+        { title: "TechCrunch", url: "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/" }
+      ],
+      xAccounts: [],
+    },
+
   ],
 };
 
