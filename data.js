@@ -14064,6 +14064,35 @@ const LONGINUS_DATA = {
       xAccounts: [],
     },
 
+
+    {
+      id: "2026-12-23-inside-anthropic-ai-agents-run-the-show",
+      title: "Inside Anthropic, AI agents run the show and humans try to catch up",
+      date: "2026-12-23",
+      category: "win",
+      severity: "win",
+      tags: ["ai-agent","techcrunch"],
+      body: "Anthropic, the first publicly-traded AI company is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+      sources: [
+        { title: "TechCrunch", url: "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/" }
+      ],
+      xAccounts: [],
+    },
+
+    {
+      id: "2026-12-23-cloudflare-reports-3-000-jump-in-cyberat",
+      title: "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      date: "2026-12-23",
+      category: "hack",
+      severity: "moderate",
+      tags: ["ai-hack","techcrunch"],
+      body: "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+      sources: [
+        { title: "TechCrunch", url: "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/" }
+      ],
+      xAccounts: [],
+    },
+
   ],
 };
 
