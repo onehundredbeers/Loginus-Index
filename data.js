@@ -1,7 +1,7 @@
 const LONGINUS_DATA = {
 
   meta: {
-    lastUpdated: "2026-12-22",
+    lastUpdated: "2026-12-23",
     threatLevel: "ELEVATED",
     accelerationStatus: "ADVANCING",
     entryCount: 0,
@@ -14045,6 +14045,21 @@ const LONGINUS_DATA = {
       body: "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
       sources: [
         { title: "TechCrunch", url: "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/" }
+      ],
+      xAccounts: [],
+    },
+
+
+    {
+      id: "2026-12-23-infratrust-warns-of-exploited-network-de",
+      title: "InfraTrust warns of exploited network device flaws, AI-powered attacks",
+      date: "2026-12-23",
+      category: "win",
+      severity: "win",
+      tags: ["ai-agent","bleepingcomputer"],
+      body: "Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agents to exploit vulnerabilities. [...]",
+      sources: [
+        { title: "BleepingComputer", url: "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/" }
       ],
       xAccounts: [],
     },
