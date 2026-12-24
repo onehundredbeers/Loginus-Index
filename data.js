@@ -1,7 +1,7 @@
 const LONGINUS_DATA = {
 
   meta: {
-    lastUpdated: "2026-12-23",
+    lastUpdated: "2026-12-24",
     threatLevel: "ELEVATED",
     accelerationStatus: "ADVANCING",
     entryCount: 0,
@@ -14089,6 +14089,35 @@ const LONGINUS_DATA = {
       body: "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
       sources: [
         { title: "TechCrunch", url: "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/" }
+      ],
+      xAccounts: [],
+    },
+
+
+    {
+      id: "2026-12-23-sam-altman-proposes-a-new-federal-agency",
+      title: "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      date: "2026-12-23",
+      category: "hack",
+      severity: "moderate",
+      tags: ["ai-safety","techcrunch"],
+      body: "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+      sources: [
+        { title: "TechCrunch", url: "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/" }
+      ],
+      xAccounts: [],
+    },
+
+    {
+      id: "2026-12-24-bring-third-party-guardrails-to-your-ai",
+      title: "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
+      date: "2026-12-24",
+      category: "tool",
+      severity: "tool",
+      tags: ["ai-agent","aws-ml"],
+      body: "Amazon Bedrock AgentCore now supports third-party guardrails, so you can apply security checks from providers you already use to agent prompts, model responses, and tool interactions. AgentCore policy makes the final allow or deny decision outside the agent's code.",
+      sources: [
+        { title: "AWS ML", url: "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/" }
       ],
       xAccounts: [],
     },
