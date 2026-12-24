@@ -14122,6 +14122,21 @@ const LONGINUS_DATA = {
       xAccounts: [],
     },
 
+
+    {
+      id: "2026-12-23-palo-alto-networks-to-acquire-terra-secu",
+      title: "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      date: "2026-12-23",
+      category: "legislation",
+      severity: "moderate",
+      tags: ["ai-attack","techcrunch"],
+      body: "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+      sources: [
+        { title: "TechCrunch", url: "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/" }
+      ],
+      xAccounts: [],
+    },
+
   ],
 };
 
