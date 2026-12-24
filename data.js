@@ -14152,6 +14152,21 @@ const LONGINUS_DATA = {
       xAccounts: [],
     },
 
+
+    {
+      id: "2026-12-24-singapore-healthcare-data-breach-impacts",
+      title: "Singapore healthcare data breach impacts 1.1 million people",
+      date: "2026-12-24",
+      category: "tool",
+      severity: "tool",
+      tags: ["ai-tool","bleepingcomputer"],
+      body: "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
+      sources: [
+        { title: "BleepingComputer", url: "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/" }
+      ],
+      xAccounts: [],
+    },
+
   ],
 };
 
