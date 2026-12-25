@@ -1,7 +1,7 @@
 const LONGINUS_DATA = {
 
   meta: {
-    lastUpdated: "2026-12-24",
+    lastUpdated: "2026-12-25",
     threatLevel: "ELEVATED",
     accelerationStatus: "ADVANCING",
     entryCount: 0,
@@ -14163,6 +14163,21 @@ const LONGINUS_DATA = {
       body: "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
       sources: [
         { title: "BleepingComputer", url: "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/" }
+      ],
+      xAccounts: [],
+    },
+
+
+    {
+      id: "2026-12-24-in-defense-of-openai-s-anti-capitalist-p",
+      title: "In defense of OpenAI’s anti-capitalist poet AI agents",
+      date: "2026-12-24",
+      category: "win",
+      severity: "win",
+      tags: ["ai-agent","techcrunch"],
+      body: "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+      sources: [
+        { title: "TechCrunch", url: "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/" }
       ],
       xAccounts: [],
     },
