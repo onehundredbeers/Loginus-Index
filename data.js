@@ -1,7 +1,7 @@
 const LONGINUS_DATA = {
 
   meta: {
-    lastUpdated: "2026-12-28",
+    lastUpdated: "2026-12-29",
     threatLevel: "ELEVATED",
     accelerationStatus: "ADVANCING",
     entryCount: 0,
@@ -14207,6 +14207,49 @@ const LONGINUS_DATA = {
       body: "Foundation models on Amazon Bedrock follow a published Active, Legacy, and End-of-Life lifecycle, yet many teams treat it as permanent and scramble when the Legacy notice lands. This post shows how to build model-lifecycle readiness at design time: a model-by-Region inventory, model ID as configu...",
       sources: [
         { title: "AWS ML", url: "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/" }
+      ],
+      xAccounts: [],
+    },
+
+
+    {
+      id: "2026-12-29-a-defensive-framework-to-mitigate-agenti",
+      title: "A Defensive Framework to Mitigate Agentic Attacks",
+      date: "2026-12-29",
+      category: "tool",
+      severity: "tool",
+      tags: ["ai-agent","the-hacker-news"],
+      body: "The intrusion attack no longer needs a person Attackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agents a goal and a set of ordinary hacking tools. The agents scan, try, read the result and try again, day and night, with a planner assigning each one its next ...",
+      sources: [
+        { title: "The Hacker News", url: "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html" }
+      ],
+      xAccounts: [],
+    },
+
+    {
+      id: "2026-12-29-hackers-exploit-critical-rce-flaw-in-byt",
+      title: "Hackers exploit critical RCE flaw in ByteDance AI agent",
+      date: "2026-12-29",
+      category: "win",
+      severity: "win",
+      tags: ["ai-agent","bleepingcomputer"],
+      body: "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]",
+      sources: [
+        { title: "BleepingComputer", url: "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/" }
+      ],
+      xAccounts: [],
+    },
+
+    {
+      id: "2026-12-29-reuse-layer-what-compounds-when-ai-engin",
+      title: "Reuse Layer: What compounds when AI engineers leave the room",
+      date: "2026-12-29",
+      category: "win",
+      severity: "win",
+      tags: ["ai-agent","aws-ml"],
+      body: "When forward-deployed AI engineers rotate off, the prompts, pipelines, and reviews they tuned leave with them. This post lays out the architecture of a Reuse Layer, a governed catalog that ingests, enriches, and surfaces validated building blocks by intent, so both engineers and AI agents can fin...",
+      sources: [
+        { title: "AWS ML", url: "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/" }
       ],
       xAccounts: [],
     },
