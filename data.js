@@ -1,7 +1,7 @@
 const LONGINUS_DATA = {
 
   meta: {
-    lastUpdated: "2026-12-29",
+    lastUpdated: "2026-12-31",
     threatLevel: "ELEVATED",
     accelerationStatus: "ADVANCING",
     entryCount: 0,
@@ -14250,6 +14250,21 @@ const LONGINUS_DATA = {
       body: "When forward-deployed AI engineers rotate off, the prompts, pipelines, and reviews they tuned leave with them. This post lays out the architecture of a Reuse Layer, a governed catalog that ingests, enriches, and surfaces validated building blocks by intent, so both engineers and AI agents can fin...",
       sources: [
         { title: "AWS ML", url: "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/" }
+      ],
+      xAccounts: [],
+    },
+
+
+    {
+      id: "2026-12-31-ai-assisted-hackers-abused-halopsa-ticke",
+      title: "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+      date: "2026-12-31",
+      category: "win",
+      severity: "win",
+      tags: ["ai-agent","the-hacker-news"],
+      body: "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public. The activity involved Numa, an AI agent harness that's assessed to be used by a Russian-speaking operator to break into websites...",
+      sources: [
+        { title: "The Hacker News", url: "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html" }
       ],
       xAccounts: [],
     },
