@@ -1,7 +1,7 @@
 const LONGINUS_DATA = {
 
   meta: {
-    lastUpdated: "2026-12-31",
+    lastUpdated: "2027-01-01",
     threatLevel: "ELEVATED",
     accelerationStatus: "ADVANCING",
     entryCount: 0,
@@ -14265,6 +14265,21 @@ const LONGINUS_DATA = {
       body: "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public. The activity involved Numa, an AI agent harness that's assessed to be used by a Russian-speaking operator to break into websites...",
       sources: [
         { title: "The Hacker News", url: "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html" }
+      ],
+      xAccounts: [],
+    },
+
+
+    {
+      id: "2026-12-31-anthropic-confirms-failed-cyberattacks-a",
+      title: "Anthropic confirms failed cyberattacks amid Google AI breach",
+      date: "2026-12-31",
+      category: "hack",
+      severity: "moderate",
+      tags: ["ai-breach","bleepingcomputer"],
+      body: "Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models. [...]",
+      sources: [
+        { title: "BleepingComputer", url: "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/" }
       ],
       xAccounts: [],
     },
