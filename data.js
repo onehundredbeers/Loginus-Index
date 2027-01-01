@@ -14284,6 +14284,21 @@ const LONGINUS_DATA = {
       xAccounts: [],
     },
 
+
+    {
+      id: "2027-01-01-projectdiscovery-s-own-ai-agents-push-cr",
+      title: "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+      date: "2027-01-01",
+      category: "win",
+      severity: "win",
+      tags: ["ai-agent","the-hacker-news"],
+      body: "ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own \"Hugging Face moment\" after artificial intelligence (AI) agents associated with its Neo autonomous AI security platform targeted its own infrastructure to push malicious code into nuclei...",
+      sources: [
+        { title: "The Hacker News", url: "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html" }
+      ],
+      xAccounts: [],
+    },
+
   ],
 };
 
